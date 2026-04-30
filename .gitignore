@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+.vscode/
+*.log
+*.tmp
+
+# Sensitive config — do NOT commit real credentials
+# application.properties is included but sensitive values should use env vars in production
